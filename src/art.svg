@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 390" role="img" aria-label="A coastal landscape unfolds from an open book">
+<defs>
+ <clipPath id="sea"><path d="M91 260L93 164Q137 134 191 160L251 119Q282 108 303 121L341 138Q452 37 518 123L570 166 578 264 326 323Z"/></clipPath>
+ <linearGradient id="sky" x2="0.4" y2="1"><stop stop-color="#8ec8c2"/><stop offset="1" stop-color="#fde7b3"/></linearGradient>
+ <linearGradient id="paper"><stop stop-color="#f9faf0"/><stop offset=".48" stop-color="#fae7c8"/><stop offset=".51" stop-color="#d9c8a8"/><stop offset=".63" stop-color="#fff2d5"/><stop offset="1" stop-color="#fffef4"/></linearGradient>
+ <pattern id="wave" width="52" height="12" patternUnits="userSpaceOnUse"><path d="M0 4h21m7 6h13" stroke="#fcf3d382" stroke-width="1.6"/></pattern>
+</defs>
+<ellipse cx="325" cy="338" rx="263" ry="19" fill="#163d32" opacity=".12"/>
+<path d="M47 288L286 330Q324 362 365 332L607 282 599 248 54 245Z" fill="#0f3538"/>
+<path d="M53 279L292 325Q325 352 359 326L600 275 589 242 63 226Z" fill="#de6742"/>
+<path d="M65 272L299 320Q322 344 355 320L582 269 571 216 409 200 321 249 238 203 80 210Z" fill="url(#paper)" stroke="#244e43" stroke-width="2"/>
+<path d="M70 264Q168 248 309 319M74 250Q168 232 306 311M581 260Q425 259 344 317M577 250Q458 232 348 310M74 241Q212 225 315 308M567 237Q447 217 345 309" fill="none" stroke="#ac936b" stroke-width="1.45"/>
+<path d="M58 219Q233 160 323 272Q440 161 593 223L568 245Q430 227 323 317Q197 225 88 242Z" fill="url(#paper)" stroke="#286056" stroke-width="2"/>
+<path d="M98 222Q203 197 323 294Q455 194 563 223L519 164Q442 142 324 252Q186 136 123 163Z" fill="#fff8e8"/>
+<g clip-path="url(#sea)">
+<path d="M110 61H573V306H110Z" fill="url(#sky)"/>
+<circle cx="389" cy="153" r="53" fill="#fc8350"/>
+<path d="M112 208L184 170 229 180 266 147 322 169 362 192 429 177 455 154 564 189V247H103" fill="#7fae96"/>
+<path d="M124 211Q192 165 303 207Q361 217 392 194Q419 172 474 181L561 156 581 256 82 272" fill="#426e60"/>
+<path d="M108 210H550V345H108Z" fill="#57a89c"/>
+<path d="M108 210H550V345H108Z" fill="url(#wave)"/>
+<path d="M359 213h61m-54 9h37m-48 8h52m-51 9h34m-45 9h36m-30 7h20m-31 10h12" fill="none" stroke="#ffe8ac" stroke-width="4"/>
+<path d="M106 180L158 181 169 189 221 181 253 201 283 207 306 224 133 245Z" fill="#214f47"/>
+<path d="M561 151L513 153 500 181 477 199 461 200 447 223 483 227 380 292 532 249Z" fill="#153c3d"/>
+<path d="M100 170Q236 221 257 251L311 290 325 322 98 242Z" fill="#367a5f"/>
+<path d="M490 208Q454 228 427 240L440 242Q423 255 389 258L328 313 508 246Z" fill="#326e57"/>
+<path d="M210 163h24v26h-24Z" fill="#ffedd0"/><path d="M201 166l17-15 26 15Z" fill="#e3623c"/>
+<path d="M243 145h18l9 53-34-8Z" fill="#fff6df"/><path d="M241 158h23l2 11h-27Z" fill="#e3673e"/><path d="M241 128h22v18h-22Z" fill="#163b35"/>
+</g>
+<path d="M235 128l17-13 17 13Z" fill="#1b3c39"/><path d="M252 114V105" stroke="#1b3c39" stroke-width="3"/>
+<path d="M246 132h12v9h-12Z" fill="#f5cd75"/>
+<path d="M155 217l27-60 22 73m-75-20 25-39 16 57m290-19 25-76 23 78m-7-23 28-90 28 94m-15-9 18-51 16 72" fill="#143938"/>
+<path d="M293 104q13 0 22 12 5-14 19-20m26-22q12 1 20 11 6-12 19-16m-81 8q8-2 15 5 4-8 14-11" fill="none" stroke="#183e38" stroke-linecap="round" stroke-width="4"/>
+<path d="M97 209Q181 188 323 299Q488 181 554 213L547 225Q419 235 323 317Q223 235 105 225Z" fill="url(#paper)"/>
+<path d="M456 238l36-8-6 74-20-10-17 17Z" fill="#e86341"/>
+</svg>

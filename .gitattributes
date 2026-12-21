@@ -1,0 +1,13 @@
+* text=auto
+*.js text eol=lf
+*.cjs text eol=lf
+*.py text eol=lf
+*.html text eol=lf
+*.ttf binary
+*.traineddata binary
+*.jar binary
+*.pdf binary
+*.png binary
+*.jpg binary
+android/gradlew text eol=lf
+android/gradlew.bat text eol=crlf

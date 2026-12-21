@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f8f7f0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob:; font-src data: blob:; style-src 'unsafe-inline'; img-src data: blob:; worker-src blob:; connect-src blob: data:; media-src blob:; frame-src blob:; base-uri 'none'; form-action 'none'">
+<title>Foliofold · Book studio</title>
+<style>
+@@CSS@@
+</style></head><body>
+<header class="mast"><div class="brand"><svg viewBox="0 0 40 38" width="36" height="36" fill="none"><path d="M2 7l16 7v21L2 28Z" fill="#1c5e50"/><path d="M38 7l-16 7v21l16-7Z" fill="#1c5e50"/><path d="M9 1l10 6 1 5-11-5ZM31 1 21 7l-1 5 11-5Z" fill="#e46a40"/></svg>Foliofold</div>
+<div><button class="link" id="shelfLink" data-do="shelf" hidden>My shelf</button><button data-do="about" class="circle" aria-label="About Foliofold" title="Help and privacy">?</button></div></header>
+<main>
+<section id="start">
+<div class="welcome"><div class="intro"><span class="over">Personal book studio</span><h1>From page<br>to <em>pocket.</em></h1>
+<p>Turn a PDF or a stack of scans into a book you’ll love reading on your phone.</p></div>
+<div class="art">@@ART@@</div>
+<div class="begin"><button class="primary" data-do="pick"><span data-ico="plus"></span> Choose PDF or images</button>
+<button class="secondary" data-do="sample">Try a sample book <span data-ico="arrow"></span></button>
+<div class="local"><span data-ico="lock"></span> On your device · No upload or account</div></div></div>
+<div class="formats"><span>Phone PDF</span><b>✦</b><span>Kindle EPUB</span><b>✦</b><span>HTML reader</span></div>
+</section>
+<section id="queue" hidden><div class="bar"><button data-do="reset" class="link">← Start over</button><span class="over">01 / 03</span></div>
+<div class="pair"><div><h2>Set the order</h2><p>Place pages in reading order. Add a single PDF or combine several files.</p>
+<div id="list"></div><button class="secondary" data-do="pick">+ Add more files</button></div>
+<div class="card"><label for="mode">How to read the pages</label><select id="mode"><option value="auto">Automatic · recommended</option><option value="ocr">Recognise all pages as scans</option><option value="image">Keep original page images</option></select>
+<p id="method"></p><p class="mini">Use material you have permission to convert. Keep this screen open while the book is processed.</p><button class="primary" data-do="convert">Prepare book <span data-ico="arrow"></span></button></div></div></section>
+<section id="busy" hidden><div class="wait"><div class="miniart">@@ART@@</div><span class="over">Working offline</span><h2 id="task">Reading pages</h2><p id="detail" aria-live="polite"></p><progress id="progress" max="1"></progress><p class="mini" id="phase"></p><button class="link" data-do="cancel" id="cancel">Cancel</button></div></section>
+<section id="review" hidden>
+<div class="bar"><button class="link" data-do="back">← Files</button><span class="over">02 / 03</span></div>
+<h2>Make it yours</h2><p id="count"></p>
+<div class="pair"><div class="preview"><div id="samplePage" class="paper"></div><div class="step"><button data-do="left" aria-label="Previous source page">‹</button><button id="page" data-do="edit"></button><button data-do="right" aria-label="Next source page">›</button></div></div>
+<div><button id="alert" data-do="flag"></button>
+<div class="card"><label for="title">Book title</label><input id="title" maxlength="160" required>
+<label for="author">Author</label><input id="author" placeholder="Optional" maxlength="140">
+<label for="lang">Book language</label><select id="lang"><option value="en">English</option><option value="es">Spanish</option><option value="fr">French</option><option value="it">Italian</option><option value="de">German</option><option value="pt">Portuguese</option><option value="und">Other or unknown</option></select>
+<div class="twocol"><div><label for="size">Text size</label><select id="size"><option value="classic">Classic</option><option value="large">Large</option></select></div><div><label for="paper">Paper</label><select id="paper"><option value="cream">Ivory</option><option value="white">White</option></select></div></div>
+<button class="secondary" data-do="edit">Review pages & chapters</button><button class="primary" data-do="finish">Create editions <span data-ico="arrow"></span></button></div></div></div></section>
+<section hidden id="done"><div class="bar"><button class="link" data-do="review">← Edit book</button><span class="over">03 / 03</span></div>
+<div class="pair"><div><div class="seal" data-ico="check"></div><h2>Your editions</h2><p id="ready"></p><div id="bookTitle"></div><p id="note" class="mini"></p></div><div>
+<div class="readrow" id="readrow"><button class="primary" data-do="read">Read now <span data-ico="epub"></span></button><button class="secondary" data-do="keepBook" id="keepBook">Keep on shelf</button></div><div id="outputs"></div><button class="primary" data-do="all">Save all as ZIP <span data-ico="down"></span></button><button class="secondary" data-do="reset">Convert another book</button><p class="mini">To read on Kindle, send the EPUB through Send to Kindle. Open the HTML in a browser for full screen and private notes.</p></div></div></section>
+</main>
+<input id="files" type="file" accept=".pdf,.jpg,.jpeg,.png,.webp,application/pdf,image/png,image/jpeg,image/webp" multiple hidden>
+<dialog id="modal"><div class="bar"><h3 id="modalTitle"></h3><button class="circle" data-do="close" aria-label="Close">×</button></div><div id="modalBody"></div></dialog>
+<iframe hidden id="inBook" title="Reading edition" allow="fullscreen"></iframe>
+<div id="toast" hidden role="status"></div><noscript>Open this file in a modern browser with JavaScript enabled.</noscript>
+<script type="application/json" id="pack">@@PACK@@</script>
+<script>
+@@CODE@@
+</script></body></html>

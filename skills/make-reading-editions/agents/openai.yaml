@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make Reading Editions"
+  short_description: "Reflow PDFs and scans for phones and e-readers"
+  default_prompt: "Use $make-reading-editions to convert my book or page scans to a mobile PDF, EPUB and offline HTML reader, then verify the results."

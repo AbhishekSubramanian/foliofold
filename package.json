@@ -1,0 +1,20 @@
+{
+  "name": "foliofold",
+  "private": true,
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "python tools/build.py",
+    "convert": "node src/convert.cjs",
+    "skill": "python tools/package_skill.py",
+    "test": "node tests/test.cjs assets/sample.pdf build/sample && python tools/check.py build/sample && node tests/test.cjs tests/mixed.pdf build/mixed && python tools/check.py build/mixed"
+  },
+  "dependencies": {
+    "pdfjs-dist": "5.6.205",
+    "@napi-rs/canvas": "0.1.100",
+    "tesseract.js-core": "7.0.0"
+  },
+  "description": "Make phone PDFs, reflowable EPUBs and offline HTML readers from books and scans."
+}
